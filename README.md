@@ -84,6 +84,3 @@ Test-set RMSE (lower is better), in index points:
 - Predict daily returns or price direction instead of the price level, which removes the random-walk effect that inflates R².
 - Get headline data that covers the same period as the price data, so all experiments share one test period.
 
-## Author
-
-Karthikeyan S
